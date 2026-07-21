@@ -1,0 +1,221 @@
+document.addEventListener('DOMContentLoaded', () => {
+    // Header scroll state
+    const header = document.querySelector('.header-wrapper');
+    window.addEventListener('scroll', () => {
+        if (window.scrollY > 50) {
+            header.classList.add('scrolled');
+        } else {
+            header.classList.remove('scrolled');
+        }
+    });
+
+    // Search overlay interaction
+    const searchTrigger = document.querySelector('.btn-search-trigger');
+    const searchOverlay = document.querySelector('.search-overlay');
+    const searchClose = document.querySelector('.search-close');
+    const searchInput = document.querySelector('.search-box input');
+
+    if (searchTrigger && searchOverlay && searchClose) {
+        searchTrigger.addEventListener('click', () => {
+            searchOverlay.classList.add('active');
+            setTimeout(() => searchInput.focus(), 100);
+        });
+
+        searchClose.addEventListener('click', () => {
+            searchOverlay.classList.remove('active');
+        });
+
+        searchOverlay.addEventListener('click', (e) => {
+            if (e.target === searchOverlay) {
+                searchOverlay.classList.remove('active');
+            }
+        });
+        
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && searchOverlay.classList.contains('active')) {
+                searchOverlay.classList.remove('active');
+            }
+        });
+    }
+
+    // Mobile Menu Toggle
+    const mobileToggle = document.querySelector('.mobile-toggle');
+    const mobileNav = document.querySelector('.mobile-nav');
+    const mobileCloseBtn = document.querySelector('.mobile-nav-close');
+
+    if (mobileNav) {
+        if (mobileToggle) {
+            mobileToggle.addEventListener('click', () => {
+                mobileToggle.classList.toggle('active');
+                mobileNav.classList.toggle('active');
+                document.body.classList.toggle('no-scroll');
+            });
+        }
+
+        if (mobileCloseBtn) {
+            mobileCloseBtn.addEventListener('click', () => {
+                if (mobileToggle) mobileToggle.classList.remove('active');
+                mobileNav.classList.remove('active');
+                document.body.classList.remove('no-scroll');
+            });
+        }
+    }
+
+    // Mobile Accordion Menus
+    const mobileLinks = document.querySelectorAll('.mobile-nav-link');
+    
+    mobileLinks.forEach(link => {
+        link.addEventListener('click', (e) => {
+            const parentLi = link.parentElement;
+            const submenu = parentLi.querySelector('.mobile-submenu');
+            
+            if (submenu) {
+                e.preventDefault();
+                
+                // Toggle current submenu
+                const isActive = submenu.classList.contains('active');
+                
+                // Close other submenus at the same level
+                const siblingLis = parentLi.parentElement.children;
+                for (let sibling of siblingLis) {
+                    const siblingSub = sibling.querySelector('.mobile-submenu');
+                    const siblingLink = sibling.querySelector('.mobile-nav-link');
+                    if (siblingSub && siblingSub !== submenu) {
+                        siblingSub.classList.remove('active');
+                        if (siblingLink) siblingLink.classList.remove('active');
+                    }
+                }
+                
+                if (isActive) {
+                    submenu.classList.remove('active');
+                    link.classList.remove('active');
+                } else {
+                    submenu.classList.add('active');
+                    link.classList.add('active');
+                }
+            }
+        });
+    // Scrolling Ticker speed speedup on scroll
+    const tickerTrack = document.querySelector('.ticker-track');
+    if (tickerTrack) {
+        let lastScrollTop = window.pageYOffset || document.documentElement.scrollTop;
+        let targetSpeed = 30;
+        let currentSpeed = 30;
+        
+        window.addEventListener('scroll', () => {
+            const st = window.pageYOffset || document.documentElement.scrollTop;
+            const delta = Math.abs(st - lastScrollTop);
+            lastScrollTop = st <= 0 ? 0 : st;
+            
+            if (delta > 0) {
+                // Increase speed proportionally to scroll velocity (lower duration is faster)
+                targetSpeed = Math.max(5, 30 - delta * 0.45);
+            }
+        });
+        
+        // Smoothly decay back to normal speed (30s duration)
+        setInterval(() => {
+            if (currentSpeed !== targetSpeed) {
+                currentSpeed += (targetSpeed - currentSpeed) * 0.1;
+                if (Math.abs(currentSpeed - targetSpeed) < 0.1) {
+                    currentSpeed = targetSpeed;
+                }
+                tickerTrack.style.animationDuration = `${currentSpeed}s`;
+            }
+            
+            // Decay target speed back to base speed
+            if (targetSpeed < 30) {
+                targetSpeed += (30 - targetSpeed) * 0.08;
+            }
+        }, 50);
+    }
+
+    // Testimonial Slider Interaction
+    const testimonials = [
+        {
+            category: "Business Strategy",
+            quote: `"The standard chunk of Lorem Ipsum used since the 1500s is reproduced below for those interested, Bonorum Malorum Cicero are also their exact original form, accompanied by English versions."`,
+            author: "Leslie Alexander",
+            position: "President of Sales",
+            image: "testimonials_ai_01.jpg"
+        },
+        {
+            category: "AI Automation",
+            quote: `"Implementing Guardian One's custom AI chatbot has transformed our operational efficiency. We have automated over 75% of customer inquiries within weeks."`,
+            author: "Robert Fox",
+            position: "Chief Technology Officer",
+            image: "ai_about.jpg"
+        },
+        {
+            category: "Data Intelligence",
+            quote: `"Their predictive analytics suite gave us full visibility into our logistics chain, reducing delivery delays and cutting unnecessary inventory costs."`,
+            author: "Kristin Watson",
+            position: "VP of Logistics",
+            image: "ai_000002.png"
+        }
+    ];
+
+    let currentTestimonialIndex = 0;
+
+    const testimonialImage = document.getElementById('testimonial-image');
+    const testimonialCategory = document.getElementById('testimonial-category');
+    const testimonialQuote = document.getElementById('testimonial-quote');
+    const testimonialAuthor = document.getElementById('testimonial-author');
+    const testimonialPosition = document.getElementById('testimonial-position');
+    const btnPrev = document.querySelector('.btn-prev');
+    const btnNext = document.querySelector('.btn-next');
+
+    function updateTestimonial(index) {
+        if (!testimonialImage || !testimonialCategory || !testimonialQuote || !testimonialAuthor || !testimonialPosition) return;
+        
+        testimonialImage.style.opacity = 0;
+        testimonialQuote.style.opacity = 0;
+
+        setTimeout(() => {
+            const data = testimonials[index];
+            testimonialImage.src = data.image;
+            testimonialCategory.textContent = data.category;
+            testimonialQuote.textContent = data.quote;
+            testimonialAuthor.textContent = data.author;
+            testimonialPosition.textContent = data.position;
+
+            testimonialImage.style.opacity = 1;
+            testimonialQuote.style.opacity = 1;
+        }, 250);
+    }
+
+    if (btnPrev && btnNext) {
+        btnPrev.addEventListener('click', () => {
+            currentTestimonialIndex = (currentTestimonialIndex - 1 + testimonials.length) % testimonials.length;
+            updateTestimonial(currentTestimonialIndex);
+        });
+
+        btnNext.addEventListener('click', () => {
+            currentTestimonialIndex = (currentTestimonialIndex + 1) % testimonials.length;
+            updateTestimonial(currentTestimonialIndex);
+        });
+    }
+
+});
+
+// FAQ Accordion Global Interaction
+function toggleFaq(element) {
+    if (!element) return;
+    const isActive = element.classList.contains('active');
+    
+    // Collapse all items
+    const allItems = document.querySelectorAll('.faq-item');
+    allItems.forEach(i => {
+        i.classList.remove('active');
+        const arrow = i.querySelector('.faq-arrow');
+        if (arrow) arrow.textContent = '→';
+    });
+
+    // Open clicked if it was closed
+    if (!isActive) {
+        element.classList.add('active');
+        const arrow = element.querySelector('.faq-arrow');
+        if (arrow) arrow.textContent = '↓';
+    }
+}
+window.toggleFaq = toggleFaq;
