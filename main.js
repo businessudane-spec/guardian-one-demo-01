@@ -97,40 +97,7 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
 
-    // Scrolling Ticker speed speedup on scroll
-    const tickerTrack = document.querySelector('.ticker-track');
-    if (tickerTrack) {
-        let lastScrollTop = window.pageYOffset || document.documentElement.scrollTop;
-        let targetSpeed = 30;
-        let currentSpeed = 30;
-        
-        window.addEventListener('scroll', () => {
-            const st = window.pageYOffset || document.documentElement.scrollTop;
-            const delta = Math.abs(st - lastScrollTop);
-            lastScrollTop = st <= 0 ? 0 : st;
-            
-            if (delta > 0) {
-                // Increase speed proportionally to scroll velocity (lower duration is faster)
-                targetSpeed = Math.max(5, 30 - delta * 0.45);
-            }
-        });
-        
-        // Smoothly decay back to normal speed (30s duration)
-        setInterval(() => {
-            if (currentSpeed !== targetSpeed) {
-                currentSpeed += (targetSpeed - currentSpeed) * 0.1;
-                if (Math.abs(currentSpeed - targetSpeed) < 0.1) {
-                    currentSpeed = targetSpeed;
-                }
-                tickerTrack.style.animationDuration = `${currentSpeed}s`;
-            }
-            
-            // Decay target speed back to base speed
-            if (targetSpeed < 30) {
-                targetSpeed += (30 - targetSpeed) * 0.08;
-            }
-        }, 50);
-    }
+
 
     // Testimonial Slider Interaction
     const testimonials = [
