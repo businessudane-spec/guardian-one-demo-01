@@ -3633,3 +3633,25 @@ footer {
         height: 300px;
     }
 }
+
+/* Full-Width Footer Overrides (for contact.html and non-homepages) */
+footer.footer-fullwidth {
+    background: #061153;
+    padding: 5rem 0 2rem;
+}
+
+footer.footer-fullwidth .footer-card-container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    border-radius: 0;
+    padding: 0 2rem;
+    box-shadow: none;
+    background: transparent;
+}
+
+@media (max-width: 768px) {
+    footer.footer-fullwidth .footer-card-container {
+        padding: 0 1rem;
+    }
+}
