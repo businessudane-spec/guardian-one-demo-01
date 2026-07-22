@@ -185,6 +185,60 @@ document.addEventListener('DOMContentLoaded', () => {
         revealObserver.observe(el);
     });
 
+    // Number Counter Animation
+    const counterElements = document.querySelectorAll('[data-counter]');
+    
+    const countUp = (element) => {
+        const target = parseFloat(element.getAttribute('data-counter'));
+        const suffix = element.getAttribute('data-suffix') || '';
+        const duration = 1000; // Animation duration in milliseconds (fast)
+        const startTime = performance.now();
+        
+        const updateCount = (currentTime) => {
+            const elapsedTime = currentTime - startTime;
+            const progress = Math.min(elapsedTime / duration, 1);
+            
+            // Ease out quad timing
+            const easeProgress = progress * (2 - progress);
+            const currentValue = easeProgress * target;
+            
+            if (target % 1 !== 0) {
+                element.textContent = currentValue.toFixed(1) + suffix;
+            } else {
+                element.textContent = Math.floor(currentValue) + suffix;
+            }
+            
+            if (progress < 1) {
+                requestAnimationFrame(updateCount);
+            } else {
+                if (target % 1 !== 0) {
+                    element.textContent = target.toFixed(1) + suffix;
+                } else {
+                    element.textContent = target + suffix;
+                }
+            }
+        };
+        
+        requestAnimationFrame(updateCount);
+    };
+
+    const counterObserver = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                countUp(entry.target);
+                observer.unobserve(entry.target);
+            }
+        });
+    }, {
+        threshold: 0.1
+    });
+
+    counterElements.forEach(el => {
+        const suffix = el.getAttribute('data-suffix') || '';
+        el.textContent = "0" + suffix;
+        counterObserver.observe(el);
+    });
+
 });
 
 // FAQ Accordion Global Interaction
