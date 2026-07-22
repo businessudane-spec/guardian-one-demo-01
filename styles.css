@@ -896,33 +896,37 @@ ul {
 }
 
 /* Card 1 Split Layout */
-.deck-card-split {
+.card-ai-solutions {
+    padding: 0;
+}
+
+.card-ai-solutions .deck-card-split {
     display: grid;
-    grid-template-columns: 0.95fr 1.05fr;
-    gap: 1.5rem;
+    grid-template-columns: 1.1fr 1fr;
+    gap: 0;
     height: 100%;
-    align-items: center;
+    align-items: stretch;
 }
 
-.deck-card-img-side {
+.card-ai-solutions .deck-card-img-side {
     width: 100%;
     height: 100%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
+    overflow: hidden;
 }
 
-.deck-side-img {
+.card-ai-solutions .deck-side-img {
     width: 100%;
-    height: auto;
-    object-fit: contain;
-    border-radius: 14px;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 24px 0 0 24px;
 }
 
-.deck-card-text-side {
+.card-ai-solutions .deck-card-text-side {
     display: flex;
     flex-direction: column;
     gap: 0.75rem;
+    padding: 3rem 2rem 3rem 1.5rem;
+    justify-content: center;
 }
 
 .deck-card h3 {
@@ -1218,20 +1222,33 @@ ul {
 
 .stat-counter-card:hover {
     transform: translateY(-3px);
-    box-shadow: var(--shadow-sm);
-    border-color: rgba(0, 85, 255, 0.15);
+    box-shadow: 0 10px 25px rgba(6, 17, 83, 0.06);
+    border-color: rgba(0, 85, 255, 0.25);
+}
+
+.stat-counter-card:hover .stat-icon-wrapper {
+    background: #0055ff;
+    color: #ffffff;
+    transform: scale(1.05);
 }
 
 .stat-icon-wrapper {
-    width: 52px;
-    height: 52px;
-    border-radius: 12px;
-    background: #f1f5f9;
+    width: 60px;
+    height: 60px;
+    border-radius: 16px;
+    background: #eff6ff;
     color: #0055ff;
     display: flex;
     align-items: center;
     justify-content: center;
-    font-size: 1.25rem;
+    font-size: 1.5rem;
+    transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.stat-icon-wrapper svg {
+    width: 28px;
+    height: 28px;
+    transition: transform 0.25s ease;
 }
 
 .stat-counter-info {
@@ -1685,20 +1702,22 @@ ul {
 }
 
 .industries-circle-ornament {
-    width: 48px;
-    height: 48px;
-    border-radius: 50%;
-    border: 1px solid var(--border-color);
-    display: flex;
-    align-items: center;
-    justify-content: center;
+    width: 24px;
+    height: 38px;
+    border-radius: 12px;
+    border: 2px solid #94a3b8;
+    display: block;
+    position: relative;
 }
 
 .ornament-dot {
-    width: 6px;
-    height: 6px;
-    border-radius: 50%;
+    width: 4px;
+    height: 8px;
+    border-radius: 2px;
     background: #0055ff;
+    display: block;
+    margin: 6px auto 0;
+    animation: mouseScroll 1.6s infinite ease-in-out;
 }
 
 .industries-links-col {
@@ -3653,5 +3672,47 @@ footer.footer-fullwidth .footer-card-container {
 @media (max-width: 768px) {
     footer.footer-fullwidth .footer-card-container {
         padding: 0 1rem;
+    }
+}
+
+/* Scroll Reveal Entry Animations */
+.reveal-hidden {
+    opacity: 0 !important;
+    transform: translateY(30px) !important;
+    transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1) !important;
+    will-change: opacity, transform;
+}
+
+.reveal-visible {
+    opacity: 1 !important;
+    transform: translateY(0) !important;
+}
+
+/* Stagger entrance delays */
+.deck-card:nth-child(1).reveal-visible { transition-delay: 0.1s !important; }
+.deck-card:nth-child(2).reveal-visible { transition-delay: 0.2s !important; }
+.deck-card:nth-child(3).reveal-visible { transition-delay: 0.3s !important; }
+
+.stat-counter-card:nth-child(1).reveal-visible { transition-delay: 0.1s !important; }
+.stat-counter-card:nth-child(2).reveal-visible { transition-delay: 0.2s !important; }
+.stat-counter-card:nth-child(3).reveal-visible { transition-delay: 0.3s !important; }
+.stat-counter-card:nth-child(4).reveal-visible { transition-delay: 0.4s !important; }
+
+/* Computer Mouse Pointer Scroll Animation */
+@keyframes mouseScroll {
+    0% {
+        opacity: 0;
+        transform: translateY(0);
+    }
+    15% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 1;
+        transform: translateY(6px);
+    }
+    100% {
+        opacity: 0;
+        transform: translateY(6px);
     }
 }

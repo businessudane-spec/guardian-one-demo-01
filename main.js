@@ -95,6 +95,8 @@ document.addEventListener('DOMContentLoaded', () => {
                 }
             }
         });
+    });
+
     // Scrolling Ticker speed speedup on scroll
     const tickerTrack = document.querySelector('.ticker-track');
     if (tickerTrack) {
@@ -195,6 +197,26 @@ document.addEventListener('DOMContentLoaded', () => {
             updateTestimonial(currentTestimonialIndex);
         });
     }
+
+    // Scroll Reveal Animation Observer
+    const revealElements = document.querySelectorAll('.hero-content, .hero-image-wrapper, .deck-card, .innovation-text-col, .innovation-img-col, .stat-counter-card, .industry-item-link, .industries-text-col, .why-us-left, .why-us-right, .industries-links-col, .faq-accordion, .contact-form-card, .contact-info-cards-list, .contact-banner-content');
+    
+    const revealObserver = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('reveal-visible');
+                observer.unobserve(entry.target); // Animates once
+            }
+        });
+    }, {
+        threshold: 0.1,
+        rootMargin: '0px 0px -50px 0px'
+    });
+    
+    revealElements.forEach(el => {
+        el.classList.add('reveal-hidden');
+        revealObserver.observe(el);
+    });
 
 });
 
