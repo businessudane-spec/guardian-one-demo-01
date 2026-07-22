@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Guardian One Technologies</title>
+    <meta name="description" content="Get in touch with Guardian One Technologies for enterprise IT solutions, AI strategy consulting, and support.">
+    <link rel="stylesheet" href="styles.css">
+    <script>
+    function toggleFaq(element) {
+        if (!element) return;
+        const isActive = element.classList.contains('active');
+        const allItems = document.querySelectorAll('.faq-item');
+        allItems.forEach(function(i) {
+            i.classList.remove('active');
+            var arrow = i.querySelector('.faq-arrow');
+            if (arrow) arrow.textContent = '→';
+        });
+        if (!isActive) {
+            element.classList.add('active');
+            var arrow = element.querySelector('.faq-arrow');
+            if (arrow) arrow.textContent = '↓';
+        }
+    }
+
+    function toggleMobileNav() {
+        var mobileNav = document.querySelector('.mobile-nav');
+        var mobileToggle = document.querySelector('.mobile-toggle');
+        if (mobileNav) {
+            mobileNav.classList.toggle('active');
+            document.body.classList.toggle('no-scroll');
+        }
+        if (mobileToggle) {
+            mobileToggle.classList.toggle('active');
+        }
+    }
+
+    function toggleHeaderSearch(e) {
+        if (e) e.stopPropagation();
+        var popover = document.getElementById('header-search-popover');
+        var input = document.getElementById('popover-search-input');
+        if (popover) {
+            var isActive = popover.classList.contains('active');
+            popover.classList.toggle('active');
+            if (!isActive && input) {
+                setTimeout(function() { input.focus(); }, 100);
+            }
+        }
+    }
+
+    function fillSearchTag(tagText) {
+        var input = document.getElementById('popover-search-input');
+        if (input) {
+            input.value = tagText;
+            input.focus();
+        }
+    }
+
+    function handleSearchSubmit(e) {
+        e.preventDefault();
+        var input = document.getElementById('popover-search-input');
+        if (input && input.value.trim() !== '') {
+            alert('Searching Guardian One for: "' + input.value.trim() + '"');
+            var popover = document.getElementById('header-search-popover');
+            if (popover) popover.classList.remove('active');
+        }
+    }
+
+    document.addEventListener('click', function(e) {
+        var wrapper = document.querySelector('.search-trigger-wrapper');
+        var popover = document.getElementById('header-search-popover');
+        if (wrapper && popover && !wrapper.contains(e.target)) {
+            popover.classList.remove('active');
+        }
+    });
+    </script>
+    <script src="main.js" defer></script>
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header class="header-wrapper" id="site-header">
+        <div class="header-container">
+            <!-- Brand Logo -->
+            <a href="index.html" class="logo" id="brand-logo" style="display:flex; align-items:center;">
+                <img src="logo.svg" alt="Guardian One Logo" style="height: 50px; width: auto;">
+            </a>
+
+            <!-- Desktop Nav Menu -->
+            <nav class="nav-menu">
+                <div class="nav-item">
+                    <a href="index.html" class="nav-link">Home</a>
+                </div>
+
+                <!-- Products Download Button -->
+                <div class="nav-item">
+                    <a href="downloads/New Partners Portfolio (Final of Final for Printing).pdf" download class="btn-nav-download">
+                        <span>Portfolio ⤓</span>
+                    </a>
+                </div>
+            </nav>
+
+            <!-- Actions -->
+            <div class="header-actions">
+                <a href="contact.html" class="btn-cta" id="btn-contact-trigger">
+                    <span>Contact Us</span>
+                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                </a>
+                <div class="search-trigger-wrapper">
+                    <button class="btn-search-trigger" aria-label="Open Search" onclick="toggleHeaderSearch(event)">
+                        <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
+                    </button>
+                    <!-- Small Dropdown Search Box Below Icon -->
+                    <div class="header-search-popover" id="header-search-popover">
+                        <form class="popover-search-form" onsubmit="handleSearchSubmit(event)">
+                            <div class="popover-input-wrapper">
+                                <svg width="18" height="18" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
+                                <input type="text" id="popover-search-input" placeholder="Type to search..." autocomplete="off">
+                                <button type="submit" class="popover-submit-btn">Search</button>
+                            </div>
+                        </form>
+                        <div class="popover-quick-tags">
+                            <span class="tag-title">Quick Search:</span>
+                            <button type="button" class="search-tag" onclick="fillSearchTag('AI Solutions')">AI Solutions</button>
+                            <button type="button" class="search-tag" onclick="fillSearchTag('Cloud')">Cloud</button>
+                            <button type="button" class="search-tag" onclick="fillSearchTag('Services')">Services</button>
+                        </div>
+                    </div>
+                </div>
+                <button class="mobile-toggle" aria-label="Toggle Menu" onclick="toggleMobileNav()">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav">
+        <div class="mobile-nav-header">
+            <button class="mobile-nav-close" aria-label="Close Menu" onclick="toggleMobileNav()">✕</button>
+        </div>
+        <div class="mobile-nav-brand">
+            <img src="logo.svg" alt="Guardian One Logo" class="mobile-brand-logo">
+        </div>
+        <p class="mobile-nav-bio">
+            We empower enterprises with next-generation AI solutions, strategic technology consulting, and scalable cloud infrastructure tailored to drive digital transformation.
+        </p>
+        <div class="mobile-nav-gallery">
+            <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=200&q=80" alt="Team Collaboration">
+            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80" alt="Consulting Session">
+            <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=200&q=80" alt="Digital Technology">
+            <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=200&q=80" alt="Strategy Planning">
+            <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=200&q=80" alt="Analytics Review">
+            <img src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&w=200&q=80" alt="Client Advisory">
+        </div>
+        <div class="mobile-nav-contact">
+            <div class="contact-line"><strong>Call us:</strong> +1 (800) 555-0199</div>
+            <div class="contact-line"><strong>Email:</strong> contact@guardianonetech.com</div>
+            <div class="contact-line"><strong>Hours:</strong> Mon-Fri: 8.00am - 18.00pm</div>
+        </div>
+        <div class="mobile-nav-socials">
+            <a href="#" class="social-box" aria-label="Facebook">
+                <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"/></svg>
+            </a>
+            <a href="#" class="social-box" aria-label="Instagram">
+                <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+            </a>
+            <a href="#" class="social-box" aria-label="Pinterest">
+                <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0C5.373 0 0 5.372 0 12c0 5.084 3.163 9.426 7.627 11.174-.105-.949-.2-2.405.042-3.441.218-.937 1.407-5.965 1.407-5.965s-.359-.719-.359-1.782c0-1.668.967-2.914 2.171-2.914 1.023 0 1.518.769 1.518 1.69 0 1.029-.655 2.568-.994 3.995-.283 1.194.599 2.169 1.777 2.169 2.133 0 3.772-2.249 3.772-5.495 0-2.873-2.064-4.882-5.012-4.882-3.414 0-5.418 2.561-5.418 5.207 0 1.031.397 2.138.893 2.738a.36.36 0 01.083.345l-.333 1.36c-.053.22-.174.267-.402.161-1.499-.698-2.436-2.889-2.436-4.649 0-3.785 2.75-7.262 7.929-7.262 4.163 0 7.398 2.967 7.398 6.931 0 4.136-2.607 7.464-6.227 7.464-1.216 0-2.359-.631-2.75-1.378l-.748 2.853c-.271 1.043-1.002 2.35-1.492 3.146C9.57 23.812 10.763 24 12 24c6.627 0 12-5.373 12-12 0-6.628-5.373-12-12-12z"/></svg>
+            </a>
+            <a href="#" class="social-box" aria-label="X Twitter">
+                <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </a>
+        </div>
+        <a href="contact.html" class="mobile-cta-btn">
+            Get In Touch <span class="cta-arrow">↗</span>
+        </a>
+    </div>
+
+    <!-- Contact Banner Section -->
+    <section class="contact-banner-section" style="background-image: linear-gradient(rgba(6, 17, 83, 0.75), rgba(6, 17, 83, 0.75)), url('inr_02.jpg');">
+        <div class="contact-banner-content">
+            <div class="contact-breadcrumbs">Home » <span>Contact Us</span></div>
+            <h1 class="contact-title">Contact Us</h1>
+            <div class="contact-banner-divider"></div>
+            <p class="contact-banner-desc">Construction is the process of planning, designing, and building infrastructure such as residential homes, commercial and industrial facilities.</p>
+        </div>
+    </section>
+
+    <!-- Form and Info Grid Section -->
+    <section class="contact-details-section">
+        <div class="contact-details-container">
+            <div class="contact-form-grid">
+                
+                <!-- Left: Form Card -->
+                <div class="contact-form-card">
+                    <span class="form-eyebrow">START YOUR JOURNEY TODAY</span>
+                    <h2 class="form-main-title">Let's Talk Together</h2>
+                    <form class="actual-contact-form" onsubmit="event.preventDefault(); alert('Thank you! Your request has been submitted successfully.'); this.reset();">
+                        <div class="form-row">
+                            <input type="text" placeholder="Full Name*" required>
+                            <input type="email" placeholder="Email Address*" required>
+                        </div>
+                        <div class="form-row">
+                            <input type="tel" placeholder="Phone Number*" required>
+                            <select required>
+                                <option value="" disabled selected>Your Services</option>
+                                <option value="consulting">IT Strategy & Consulting</option>
+                                <option value="cloud">Cloud Solutions</option>
+                                <option value="ai">AI & Machine Learning</option>
+                                <option value="infrastructure">Infrastructure & Managed Services</option>
+                            </select>
+                        </div>
+                        <div class="form-row full-width-row">
+                            <textarea placeholder="Message*" rows="6" required></textarea>
+                        </div>
+                        <button type="submit" class="contact-submit-btn">Submit Request ↗</button>
+                    </form>
+                </div>
+
+                <!-- Right: Details Card List -->
+                <div class="contact-info-cards-list">
+                    <!-- Email Support -->
+                    <div class="info-details-card">
+                        <div class="info-card-icon-wrapper">
+                            <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                        </div>
+                        <div class="info-card-text-block">
+                            <h4>Email Support</h4>
+                            <p>Techzenitsolution@gmail.com</p>
+                        </div>
+                    </div>
+
+                    <!-- Call Our Office -->
+                    <div class="info-details-card bg-blue-theme">
+                        <div class="info-card-icon-wrapper">
+                            <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.94.725l.548 2.2a1 1 0 01-.321.988l-1.305.98a10.582 10.582 0 004.872 4.872l.98-1.305a1 1 0 01.988-.321l2.2.548a1 1 0 01.725.94V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+                        </div>
+                        <div class="info-card-text-block">
+                            <h4>Call Our Office</h4>
+                            <p>+990 123 456 789</p>
+                        </div>
+                    </div>
+
+                    <!-- Visit Our Office -->
+                    <div class="info-details-card">
+                        <div class="info-card-icon-wrapper">
+                            <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                        </div>
+                        <div class="info-card-text-block">
+                            <h4>Visit Our Office</h4>
+                            <p>45 Business Street, NY, USA</p>
+                        </div>
+                    </div>
+
+                    <!-- WhatsApp Support -->
+                    <div class="info-details-card">
+                        <div class="info-card-icon-wrapper">
+                            <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"></path></svg>
+                        </div>
+                        <div class="info-card-text-block">
+                            <h4>WhatsApp Support</h4>
+                            <p>+990 123 456 999</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="contact-map-section">
+        <div class="map-container">
+            <div class="map-placeholder">
+                <svg width="64" height="64" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.25" d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7"></path></svg>
+                <h3>Map will be placed here</h3>
+                <p>45 Business Street, NY, USA | Coordinates: 40.7128° N, 74.0060° W</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Let's Build Something Together Strip Banner -->
+    <section class="cta-banner-strip">
+        <div class="cta-strip-container">
+            <h2>Let's Build Something Together</h2>
+            <a href="#" class="cta-strip-btn">Book a Free Consultation ↗</a>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer id="site-footer">
+        <div class="footer-card-container">
+            <div class="footer-main-layout">
+                <!-- Left brand block -->
+                <div class="footer-left-brand">
+                    <a href="index.html" class="logo">
+                        <img src="logo.svg" alt="Guardian One Logo" style="height: 50px; width: auto;">
+                    </a>
+                    <p class="footer-desc-text">Guardian One Technologies is a boutique IT consultancy in Dubai, committed to delivering smart, customized solutions that drive business success. More than just an IT provider, we are a community of passionate experts who think disruptively to solve tough challenges and spark innovation.</p>
+                    
+                    <div class="footer-contact-details">
+                        <div>Call us: +971 4 327 0677</div>
+                        <div>Email: info@guardianone.com</div>
+                        <div>Office: 3802, Liwa Heights Cluster W, DMCC, Dubai</div>
+                    </div>
+                    
+                    <div class="footer-social-row">
+                        <a href="#" class="footer-social-btn" aria-label="Facebook">FB</a>
+                        <a href="#" class="footer-social-btn" aria-label="Instagram">IG</a>
+                        <a href="#" class="footer-social-btn" aria-label="LinkedIn">LN</a>
+                        <a href="#" class="footer-social-btn" aria-label="Twitter">TW</a>
+                    </div>
+                </div>
+
+                <!-- Right content block -->
+                <div class="footer-right-content">
+                    <div class="footer-links-grid">
+                        <div>
+                            <h4 class="footer-column-title">Quick Links</h4>
+                            <ul class="footer-link-list">
+                                <li><a href="index.html">Home</a></li>
+                                <li><a href="contact.html">Contact Us</a></li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="footer-column-title">Industries</h4>
+                            <ul class="footer-link-list">
+                                <li><a href="#">E-Commerce</a></li>
+                                <li><a href="#">Healthcare</a></li>
+                                <li><a href="#">Education</a></li>
+                                <li><a href="#">Finance</a></li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="footer-column-title">Services</h4>
+                            <ul class="footer-link-list">
+                                <li><a href="#">Software Development</a></li>
+                                <li><a href="#">Cybersecurity Services</a></li>
+                                <li><a href="#">Web Development</a></li>
+                                <li><a href="#">Cloud Solutions</a></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Newsletter bar -->
+                    <div class="footer-newsletter-bar">
+                        <div class="footer-newsletter-label">Subscribe Newsletter</div>
+                        <form class="footer-newsletter-form" onsubmit="event.preventDefault();">
+                            <input type="email" placeholder="Your email address...">
+                            <button type="submit">Let's Join <span class="btn-arrow">↗</span></button>
+                        </form>
+                    </div>
+
+                    <!-- Badges row -->
+                    <div class="footer-badge-row">
+                        <!-- WORLDBIN Badge -->
+                        <svg class="footer-badge-item" viewBox="0 0 120 120" width="80" height="80" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="60" cy="60" r="48" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.2)" stroke-width="1.5"/>
+                            <circle cx="60" cy="60" r="42" stroke="rgba(255,255,255,0.08)" stroke-width="1" stroke-dasharray="3 3"/>
+                            <circle cx="60" cy="60" r="34" fill="rgba(0,85,255,0.08)" stroke="rgba(255,255,255,0.15)" stroke-width="1"/>
+                            <path d="M60 22l2 4 4.5.5-3.5 3 1 4.5-4-2.5-4 2.5 1-4.5-3.5-3 4.5-.5z" fill="rgba(255,255,255,0.5)"/>
+                            <path d="M15 52h90l-5 8 5 8H15l5-8-5-8z" fill="#0055ff" opacity="0.8" stroke="rgba(255,255,255,0.3)" stroke-width="0.75"/>
+                            <text x="60" y="62" fill="white" font-size="7.5" font-weight="bold" text-anchor="middle" font-family="sans-serif" letter-spacing="0.5">WORLDBIN</text>
+                            <text x="60" y="82" fill="rgba(255,255,255,0.5)" font-size="6" font-weight="bold" text-anchor="middle" font-family="sans-serif">GLOBAL</text>
+                        </svg>
+
+                        <!-- ISO 9001 Badge -->
+                        <svg class="footer-badge-item" viewBox="0 0 120 120" width="80" height="80" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M45 80v20l15-6 15 6V80" fill="rgba(0,85,255,0.2)" stroke="rgba(255,255,255,0.15)" stroke-width="0.75"/>
+                            <circle cx="60" cy="55" r="42" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.2)" stroke-width="1.5"/>
+                            <circle cx="60" cy="55" r="36" stroke="rgba(255,255,255,0.08)" stroke-width="1" stroke-dasharray="3 3"/>
+                            <circle cx="60" cy="55" r="28" fill="rgba(0,85,255,0.1)" stroke="rgba(255,255,255,0.15)" stroke-width="1"/>
+                            <text x="60" y="52" fill="white" font-size="9" font-weight="bold" text-anchor="middle" font-family="sans-serif">ISO</text>
+                            <text x="60" y="61" fill="white" font-size="7" font-weight="bold" text-anchor="middle" font-family="sans-serif">9001</text>
+                            <text x="60" y="70" fill="rgba(255,255,255,0.4)" font-size="5" text-anchor="middle" font-family="sans-serif">CERTIFIED</text>
+                        </svg>
+
+                        <!-- SECURE PARTNER Badge -->
+                        <svg class="footer-badge-item" viewBox="0 0 120 120" width="80" height="80" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="60" cy="60" r="44" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.2)" stroke-width="1.5"/>
+                            <circle cx="60" cy="60" r="38" stroke="rgba(255,255,255,0.1)" stroke-width="2" stroke-dasharray="2 2"/>
+                            <circle cx="60" cy="60" r="30" fill="rgba(0,85,255,0.08)" stroke="rgba(255,255,255,0.15)" stroke-width="1"/>
+                            <path d="M12 54l8-6h80l8 6-8 6H20l-8-6z" fill="#0055ff" opacity="0.8" stroke="rgba(255,255,255,0.3)" stroke-width="0.75"/>
+                            <text x="60" y="58" fill="white" font-size="6.5" font-weight="bold" text-anchor="middle" font-family="sans-serif" letter-spacing="0.5">CERTIFIED</text>
+                            <text x="60" y="76" fill="rgba(255,255,255,0.5)" font-size="5.5" font-weight="bold" text-anchor="middle" font-family="sans-serif">GUARANTEE</text>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom bar inside card -->
+            <div class="footer-bottom-bar">
+                <div>
+                    <a href="#">Terms & Agreements</a> &nbsp;&nbsp;|&nbsp;&nbsp; <a href="#">Privacy Policy</a>
+                </div>
+                <div>
+                    <span>© Copyright 2026 Guardian One Technologies</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
