@@ -102,25 +102,32 @@ document.addEventListener('DOMContentLoaded', () => {
     // Testimonial Slider Interaction
     const testimonials = [
         {
-            category: "Business Strategy",
-            quote: `"The standard chunk of Lorem Ipsum used since the 1500s is reproduced below for those interested, Bonorum Malorum Cicero are also their exact original form, accompanied by English versions."`,
-            author: "Leslie Alexander",
-            position: "President of Sales",
+            category: "Managed Infrastructure",
+            quote: `"Guardian One manages our infrastructure, security, and strategy as one connected effort — not three separate vendors we have to coordinate ourselves. That alone has saved us months of internal overhead."`,
+            author: "Leila Al Mansoori",
+            position: "Director of Operations",
             image: "testimonials_ai_01.jpg"
         },
         {
-            category: "AI Automation",
-            quote: `"Implementing Guardian One's custom AI chatbot has transformed our operational efficiency. We have automated over 75% of customer inquiries within weeks."`,
+            category: "AI Automation & Systems",
+            quote: `"Implementing Guardian One's custom AI solutions transformed our operational efficiency, automating over 75% of high-volume inquiries while guaranteeing full compliance."`,
             author: "Robert Fox",
             position: "Chief Technology Officer",
             image: "ai_about.jpg"
         },
         {
-            category: "Data Intelligence",
-            quote: `"Their predictive analytics suite gave us full visibility into our logistics chain, reducing delivery delays and cutting unnecessary inventory costs."`,
+            category: "Cybersecurity & Compliance",
+            quote: `"Their round-the-clock Centre of Excellence gave us total visibility into critical infrastructure threats, allowing us to pass rigorous regulatory audits effortlessly."`,
             author: "Kristin Watson",
-            position: "VP of Logistics",
+            position: "VP of Information Security",
             image: "ai_000002.png"
+        },
+        {
+            category: "Digital Transformation",
+            quote: `"Guardian One brought senior consultants to every single phase of our enterprise cloud migration. Their hands-on leadership delivered 99.99% uptime throughout the transition."`,
+            author: "Tariq Al-Hassan",
+            position: "Head of Enterprise Architecture",
+            image: "inr_01.jpg"
         }
     ];
 

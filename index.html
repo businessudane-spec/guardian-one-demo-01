@@ -607,17 +607,17 @@
 
     <!-- Hero Section -->
     <section class="hero" id="home-hero">
-        <div class="hero-card-container">
-            <div class="hero-container">
-                <div class="hero-content">
-                    <span class="hero-eyebrow">Your Trusted Digital Transformation Partner</span>
-                    <h1 class="hero-title">Intelligent Solutions.<br>Engineered for Distinction.</h1>
+        <div class="hero-card-container" style="padding-bottom: 0;">
+            <div class="hero-container" style="align-items: flex-end;">
+                <div class="hero-content" style="padding-bottom: 6rem;">
+                    <span class="hero-eyebrow">INTELLIGENT SOLUTIONS. ENGINEERED FOR DISTINCTION.</span>
+                    <h1 class="hero-title">Your Trusted Digital<br>Transformation Partner</h1>
                     <div class="hero-title-line"></div>
                     <p class="hero-desc">From cybersecurity and cloud to AI, enterprise infrastructure and digital innovation, Guardian One delivers intelligent technology solutions that help businesses scale securely and efficiently.</p>
                     <a href="#services-grid" class="hero-btn-cta">Explore Solutions ↗</a>
                 </div>
-                <div class="hero-image-wrapper">
-                    <img src="ai_000002.png" alt="Advanced AI Virtual Reality" class="hero-main-img">
+                <div class="hero-image-wrapper" style="align-self: flex-end; display: flex; align-items: flex-end; justify-content: flex-end; height: 100%;">
+                    <img src="ai_000002.png" alt="Advanced AI Virtual Reality" class="hero-main-img" style="max-height: 520px; object-fit: contain; object-position: bottom; vertical-align: bottom;">
                 </div>
             </div>
         </div>
@@ -626,52 +626,50 @@
     <!-- Second Section (Three Column Cards) -->
     <section class="section-cards-deck" id="services-grid">
         <div class="cards-deck-container">
-            <!-- Card 1: Custom AI Solutions -->
+            <!-- Card 1: Full-Stack Technology Delivery -->
             <div class="deck-card dark-card card-ai-solutions">
                 <div class="deck-card-split">
                     <div class="deck-card-img-side">
                         <img src="ai_0001.jpg" alt="Custom AI Solutions" class="deck-side-img">
                     </div>
                     <div class="deck-card-text-side">
-                        <h3>Custom AI Solutions</h3>
-                        <p>We provide best services ensuring your outstanding growth lorem.</p>
-                        <div class="deck-card-subheader">Build & Solutions</div>
-                        <ul class="deck-card-bullets">
-                            <li><span class="checkmark">✓</span> Quality Control System</li>
-                            <li><span class="checkmark">✓</span> Building Quality Industrial</li>
+                        <h3>Full-Stack Technology Delivery</h3>
+                        <p style="font-size: 0.8rem; color: rgba(255,255,255,0.7); margin-bottom: 0.5rem;">Digital, Solutions, Advisory, and Marketing — working together under one roof, so your infrastructure, security, and strategy are never out of sync.</p>
+                        <ul class="deck-card-bullets" style="margin-top: 0.5rem;">
+                            <li><span class="checkmark">✓</span> IT Infrastructure & Cloud</li>
+                            <li><span class="checkmark">✓</span> Cybersecurity & Compliance</li>
+                            <li><span class="checkmark">✓</span> AI, Advisory & Digital Marketing</li>
                         </ul>
                     </div>
                 </div>
             </div>
 
-            <!-- Card 2: Have a Project in Mind? -->
-            <div class="deck-card light-card card-project-form">
-                <h3>Have a Project in Mind?</h3>
-                <form class="deck-form" onsubmit="event.preventDefault();">
-                    <div class="form-row">
-                        <input type="text" placeholder="Your Name*" required>
-                        <input type="email" placeholder="Email Address*" required>
+            <!-- Card 2: Have a Project in Mind? Let's Talk Strategy -->
+            <div class="deck-card light-card card-project-form" style="padding: 2rem 1.75rem;">
+                <h3 style="font-size: 1.35rem; font-weight: 800; margin-bottom: 0.25rem;">Have a Project in Mind?</h3>
+                <h4 style="font-size: 0.95rem; font-weight: 700; color: #0055ff; margin-bottom: 0.5rem;">Let's Talk Strategy</h4>
+                <p style="font-size: 0.8rem; color: var(--text-muted); margin-bottom: 1rem; line-height: 1.4;">Tell us what you're working on and a senior consultant — not a call centre — will respond within one business day.</p>
+                <form class="deck-form" onsubmit="event.preventDefault(); alert('Request submitted successfully!'); this.reset();" style="display: flex; flex-direction: column; gap: 0.75rem;">
+                    <div class="form-group">
+                        <input type="text" placeholder="Full Name*" required style="width: 100%; padding: 0.7rem 1rem; border-radius: 8px; border: 1px solid var(--border-color); background: #ffffff;">
                     </div>
                     <div class="form-group">
-                        <select required>
-                            <option value="" disabled selected>Your Services</option>
-                            <option value="ai">AI Solutions</option>
-                            <option value="cloud">Cloud Consulting</option>
-                            <option value="cyber">Cybersecurity</option>
-                        </select>
+                        <input type="email" placeholder="Email Address*" required style="width: 100%; padding: 0.7rem 1rem; border-radius: 8px; border: 1px solid var(--border-color); background: #ffffff;">
                     </div>
-                    <button type="submit" class="deck-submit-btn">Submit Request</button>
+                    <button type="submit" class="deck-submit-btn" style="width: 100%; padding: 0.75rem; border-radius: 8px; font-weight: 700; font-size: 0.9rem;">Request a Consultation</button>
                 </form>
             </div>
 
-            <!-- Card 3: Unlock Potential Strategic Consulting -->
+            <!-- Card 3: Unlock Your Potential -->
             <div class="deck-card dark-card card-consulting-growth">
-                <div class="consulting-card-content">
-                    <h3>Unlock Your Potential Growth With Strategic Consulting Help</h3>
-                    <div class="growth-stat-box">
-                        <div class="growth-number">98<span class="pct">%</span></div>
-                        <div class="growth-label">Business Growth Rate</div>
+                <div class="consulting-card-content" style="z-index: 2; position: relative;">
+                    <h3>Unlock Your Potential</h3>
+                    <h4 style="font-size: 0.95rem; font-weight: 700; color: #0055ff; margin-bottom: 0.75rem;">Strategic Growth, Backed by Results</h4>
+                    <div class="growth-stat-box" style="margin-bottom: 0.75rem;">
+                        <div class="growth-number" style="font-size: 3rem; font-weight: 900; line-height: 1;">98<span class="pct" style="font-size: 1.5rem; color: #0055ff;">%</span></div>
+                        <div class="growth-label" style="font-size: 0.85rem; font-weight: 700; text-transform: uppercase; color: #cbd5e1; margin-top: 0.25rem;">Client Retention Rate</div>
                     </div>
+                    <p style="font-size: 0.8rem; color: rgba(255,255,255,0.7); line-height: 1.4;">Our clients don't just work with us once — they stay, because the results compound.</p>
                 </div>
                 <!-- Circular wireframe hologram vector background -->
                 <div class="card-wireframe-bg">
@@ -692,18 +690,29 @@
             <div class="about-innovation-grid">
                 <!-- Left text side -->
                 <div class="innovation-text-col">
-                    <span class="innovation-eyebrow">WELCOME TO TECHZEN AI AGENCY</span>
-                    <h2 class="innovation-title">Driving Innovation Through Strategic AI Solutions</h2>
+                    <span class="innovation-eyebrow">WELCOME TO GUARDIAN ONE TECHNOLOGIES</span>
+                    <h2 class="innovation-title">Technology Designed Around Business Outcomes.</h2>
                     
                     <div class="experience-split-row">
                         <div class="experience-left-block">
                             <div class="experience-outline-num" data-counter="7" data-suffix="+">7+</div>
                             <div class="experience-label">Years Of Experience</div>
+                            
+                            <div style="margin-top: 1.5rem; display: flex; flex-direction: column; gap: 1rem;">
+                                <div style="display: flex; align-items: center; gap: 0.75rem;">
+                                    <div class="stat-value" data-counter="300" data-suffix="+" style="font-size: 1.75rem; font-weight: 900; color: #0055ff;">300+</div>
+                                    <div class="stat-text-label" style="font-size: 0.85rem; font-weight: 700; color: var(--text-dark); text-transform: uppercase;">Projects</div>
+                                </div>
+                                <div style="display: flex; align-items: center; gap: 0.75rem;">
+                                    <div class="stat-value" data-counter="600" data-suffix="+" style="font-size: 1.75rem; font-weight: 900; color: #0055ff;">600+</div>
+                                    <div class="stat-text-label" style="font-size: 0.85rem; font-weight: 700; color: var(--text-dark); text-transform: uppercase;">Clients</div>
+                                </div>
+                            </div>
                         </div>
                         
                         <div class="experience-right-block">
                             <p class="innovation-desc">We believe that every business is uniquids our approach is never one size fits all. We tailor our strategies to fit your goals hub in software and industry dynamics.</p>
-                            <a href="#" class="innovation-cta-btn">Explore More ↗</a>
+                            <a href="contact.html" class="innovation-cta-btn">Let’s Connect ↗</a>
                         </div>
                     </div>
                 </div>
@@ -715,146 +724,95 @@
                     </div>
                 </div>
             </div>
-            
-            <!-- Lower Stats Grid -->
-            <div class="about-stats-grid">
-                <div class="stat-counter-card">
-                    <div class="stat-icon-wrapper">
-                        <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
-                    </div>
-                    <div class="stat-counter-info">
-                        <div class="stat-value" data-counter="25.5" data-suffix="K">25.5K</div>
-                        <div class="stat-text-label">Projects Completed</div>
-                    </div>
-                </div>
-                
-                <div class="stat-counter-card">
-                    <div class="stat-icon-wrapper">
-                        <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.828 14.828a4 4 0 01-5.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
-                    </div>
-                    <div class="stat-counter-info">
-                        <div class="stat-value" data-counter="300" data-suffix="+">300+</div>
-                        <div class="stat-text-label">Satisfied Clients</div>
-                    </div>
-                </div>
-                
-                <div class="stat-counter-card">
-                    <div class="stat-icon-wrapper">
-                        <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"></path></svg>
-                    </div>
-                    <div class="stat-counter-info">
-                        <div class="stat-value" data-counter="45" data-suffix="+">45+</div>
-                        <div class="stat-text-label">Team Members</div>
-                    </div>
-                </div>
-                
-                <div class="stat-counter-card">
-                    <div class="stat-icon-wrapper">
-                        <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
-                    </div>
-                    <div class="stat-counter-info">
-                        <div class="stat-value" data-counter="4.5" data-suffix="K">4.5K</div>
-                        <div class="stat-text-label">Strategic Partners</div>
-                    </div>
-                </div>
-            </div>
         </div>
     </section>
 
-    <!-- Video Showcase Section -->
-    <section class="section-video-showcase">
-        <div class="video-card-container">
-            <video class="showcase-video" autoplay muted loop playsinline>
-                <source src="https://techzenwp.rstheme.com/ai-agency/wp-content/uploads/sites/4/2026/04/ai-video_03.mp4" type="video/mp4">
-                Your browser does not support the video tag.
-            </video>
-        </div>
-    </section>
+
 
     <!-- Innovative AI Solutions Section -->
     <section class="section-innovative-solutions">
         <div class="innovative-solutions-container">
             <div class="section-title-wrapper">
                 <span class="section-eyebrow">OUR SERVICES</span>
-                <h2 class="section-title">Innovative AI Solutions</h2>
-                <p class="section-subtitle">Optimized CVs that pass Applicant Tracking Systems and reach recruiters.</p>
+                <h2 class="section-title">Four Disciplines.<br>One Accountable Partner.</h2>
+                <p class="section-subtitle">Every engagement draws on the full breadth of our capabilities — so nothing gets lost between your IT team, your security posture, and your growth strategy.</p>
             </div>
 
             <div class="innovative-cards-stack">
-                <!-- Card 1: AI Automation -->
+                <!-- Card 1: Digital -->
                 <div class="innovative-row-card" style="background-image: url('inr_01.jpg');">
                     <div class="glass-info-block">
                         <div class="glass-icon-wrapper">
                             <svg width="32" height="32" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364-6.364l-.707.707M6.343 17.657l-.707.707m0-12.728l.707.707m11.314 11.314l.707.707M12 5a7 7 0 100 14 7 7 0 000-14z"></path></svg>
                         </div>
-                        <h3>AI Automation</h3>
-                        <p>Build a system that analyzes business data and suggests actions your organization.</p>
+                        <h3>AI, Automation & Emerging Technology</h3>
+                        <p>We design and deploy AI/ML systems, intelligent automation, and immersive technologies (AR/VR) that solve genuine operational problems — not proofs-of-concept that stall after the demo.</p>
                     </div>
                     <div class="bullets-info-block">
                         <ul>
-                            <li><span class="bullet-circle"></span> AI Workflow Automation</li>
-                            <li><span class="bullet-circle"></span> AI Content Automation</li>
-                            <li><span class="bullet-circle"></span> Data Processing Automation</li>
+                            <li><span class="bullet-circle"></span> AI & Machine Learning Solutions</li>
+                            <li><span class="bullet-circle"></span> Intelligent Process Automation</li>
+                            <li><span class="bullet-circle"></span> Blockchain & Immersive Technology</li>
                         </ul>
                     </div>
-                    <div class="card-watermark-text">AUTOMATION</div>
+                    <div class="card-watermark-text">DIGITAL</div>
                 </div>
 
-                <!-- Card 2: AI Chatbots -->
+                <!-- Card 2: Solutions -->
                 <div class="innovative-row-card" style="background-image: url('inr_02.jpg');">
                     <div class="glass-info-block">
                         <div class="glass-icon-wrapper">
                             <svg width="32" height="32" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"></path></svg>
                         </div>
-                        <h3>AI Chatbots</h3>
-                        <p>We help you identify where AI can deliver the greatest impact for your organization.</p>
+                        <h3>IT Infrastructure, Cloud & Cybersecurity</h3>
+                        <p>Enterprise-grade IT ecosystems engineered for resilience — from network architecture and cloud migration to round-the-clock managed support and a 24/7 outsourced Centre of Excellence.</p>
                     </div>
                     <div class="bullets-info-block">
                         <ul>
-                            <li><span class="bullet-circle"></span> Best All-Round AI Chatbot</li>
-                            <li><span class="bullet-circle"></span> Deep Thinking & Writing</li>
-                            <li><span class="bullet-circle"></span> Productivity & Integration</li>
+                            <li><span class="bullet-circle"></span> Cloud Infrastructure (AWS, Azure, Hybrid)</li>
+                            <li><span class="bullet-circle"></span> Cybersecurity & Threat Protection</li>
+                            <li><span class="bullet-circle"></span> Managed IT Support & System Integration</li>
                         </ul>
                     </div>
-                    <div class="card-watermark-text">CHATBOTS</div>
+                    <div class="card-watermark-text">SOLUTIONS</div>
                 </div>
 
-                <!-- Card 3: Data Intelligence -->
+                <!-- Card 3: Advisory -->
                 <div class="innovative-row-card" style="background-image: url('inr_03.jpg');">
                     <div class="glass-info-block">
                         <div class="glass-icon-wrapper">
                             <svg width="32" height="32" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path></svg>
                         </div>
-                        <h3>Data Intelligence</h3>
-                        <p>Build a system that analyzes business data and suggests actions your organization.</p>
+                        <h3>Strategic Counsel for CXOs</h3>
+                        <p>Independent, data-informed guidance for leadership teams navigating digital transformation, technology investment, and operational change.</p>
                     </div>
                     <div class="bullets-info-block">
                         <ul>
-                            <li><span class="bullet-circle"></span> AI Intelligence & Visualization</li>
-                            <li><span class="bullet-circle"></span> AI Data Integration & Query</li>
-                            <li><span class="bullet-circle"></span> AI Predictive Analytics</li>
+                            <li><span class="bullet-circle"></span> Technology & Digital Transformation Strategy</li>
+                            <li><span class="bullet-circle"></span> Risk, Governance & Compliance Advisory</li>
+                            <li><span class="bullet-circle"></span> Vendor & Investment Due Diligence</li>
                         </ul>
                     </div>
-                    <div class="card-watermark-text">INTELLIGENCE</div>
+                    <div class="card-watermark-text">ADVISORY</div>
                 </div>
 
-                <!-- Card 4: Custom AI Solutions -->
+                <!-- Card 4: Marketing -->
                 <div class="innovative-row-card" style="background-image: url('inr_04.jpg');">
                     <div class="glass-info-block">
                         <div class="glass-icon-wrapper">
                             <svg width="32" height="32" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
                         </div>
-                        <h3>Custom AI Solutions</h3>
-                        <p>Build a system that analyzes business data and suggests actions your organization.</p>
+                        <h3>Data-Led Growth & Brand Experience</h3>
+                        <p>Performance marketing and creative strategy built on the same rigor we apply to technology — measured, tested, and built to convert.</p>
                     </div>
                     <div class="bullets-info-block">
                         <ul>
-                            <li><span class="bullet-circle"></span> AI Chatbot for Business</li>
-                            <li><span class="bullet-circle"></span> Custom AI Workflow</li>
-                            <li><span class="bullet-circle"></span> Custom AI Analytics</li>
+                            <li><span class="bullet-circle"></span> Performance & Digital Marketing</li>
+                            <li><span class="bullet-circle"></span> Brand & Creative Strategy</li>
+                            <li><span class="bullet-circle"></span> Omnichannel Experience Design</li>
                         </ul>
                     </div>
-                    <div class="card-watermark-text">CUSTOM AI</div>
+                    <div class="card-watermark-text">MARKETING</div>
                 </div>
             </div>
         </div>
@@ -864,8 +822,8 @@
     <section class="section-why-choose">
         <div class="why-choose-card-container">
             <div class="why-choose-header">
-                <span class="why-choose-eyebrow">WHY CHOOSE US</span>
-                <h2 class="why-choose-title">Empowering Businesses with Scalable AI Solutions</h2>
+                <span class="why-choose-eyebrow">WHY CHOOSE GUARDIAN ONE</span>
+                <h2 class="why-choose-title">One Accountable Partner Across Every Layer of Technology</h2>
             </div>
 
             <div class="why-choose-content-grid">
@@ -873,31 +831,31 @@
                 <div class="why-choose-col features-left-col">
                     <div class="why-feature-item">
                         <div class="why-feature-icon">
+                            <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"></path></svg>
+                        </div>
+                        <div class="why-feature-text">
+                            <h4>Full-Stack Ownership</h4>
+                            <p>Infrastructure, security, AI, and strategy — never a fragmented vendor list.</p>
+                        </div>
+                    </div>
+
+                    <div class="why-feature-item">
+                        <div class="why-feature-icon">
+                            <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.952 11.952 0 01-7.618 3.016A11.977 11.977 0 002.238 12c0 2.38.694 4.597 1.89 6.469A11.962 11.962 0 0012 21.364a11.962 11.962 0 008.058-2.895A11.976 11.977 0 0021.762 12c0-2.38-.694-4.597-1.89-6.469z"></path></svg>
+                        </div>
+                        <div class="why-feature-text">
+                            <h4>Enterprise-Grade Security</h4>
+                            <p>Cybersecurity built into every solution, not bolted on afterward.</p>
+                        </div>
+                    </div>
+
+                    <div class="why-feature-item">
+                        <div class="why-feature-icon">
                             <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 17v-2a4 4 0 00-4-4H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path></svg>
                         </div>
                         <div class="why-feature-text">
                             <h4>Data-Driven Decisions</h4>
-                            <p>Workflow optimization is the process of analyzing, redesigning</p>
-                        </div>
-                    </div>
-
-                    <div class="why-feature-item">
-                        <div class="why-feature-icon">
-                            <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"></path></svg>
-                        </div>
-                        <div class="why-feature-text">
-                            <h4>Faster Growth</h4>
-                            <p>Growth planning is the strategic process of setting clear</p>
-                        </div>
-                    </div>
-
-                    <div class="why-feature-item">
-                        <div class="why-feature-icon">
-                            <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"></path></svg>
-                        </div>
-                        <div class="why-feature-text">
-                            <h4>Custom Solutions</h4>
-                            <p>Brand development is the strategic process of creating, defining</p>
+                            <p>Every recommendation grounded in evidence, not assumption.</p>
                         </div>
                     </div>
                 </div>
@@ -916,31 +874,31 @@
                 <div class="why-choose-col features-right-col">
                     <div class="why-feature-item">
                         <div class="why-feature-icon">
-                            <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"></path></svg>
+                            <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
                         </div>
                         <div class="why-feature-text">
-                            <h4>Smart Automation</h4>
-                            <p>Workflow optimization is the process of analyzing, redesigning</p>
+                            <h4>Certified Partnerships</h4>
+                            <p>Strategic alliances with AWS, Microsoft Azure, HPE, Fortinet, and other global leaders.</p>
                         </div>
                     </div>
 
                     <div class="why-feature-item">
                         <div class="why-feature-icon">
-                            <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M12 16v1M10 21h4a2 2 0 002-2v-3a2 2 0 00-2-2h-3.828a2 2 0 01-1.414-.586l-2-2A2 2 0 003 9v7a2 2 0 002 2h3"></path></svg>
+                            <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 01-18 0z"></path></svg>
                         </div>
                         <div class="why-feature-text">
-                            <h4>Cost Efficiency</h4>
-                            <p>Growth planning is the strategic process of setting clear</p>
+                            <h4>24/7 Managed Support</h4>
+                            <p>Round-the-clock monitoring through our dedicated Centre of Excellence.</p>
                         </div>
                     </div>
 
                     <div class="why-feature-item">
                         <div class="why-feature-icon">
-                            <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.952 11.952 0 01-7.618 3.016A11.977 11.977 0 002.238 12c0 2.38.694 4.597 1.89 6.469A11.962 11.962 0 0012 21.364a11.962 11.962 0 008.058-2.895A11.976 11.977 0 0021.762 12c0-2.38-.694-4.597-1.89-6.469z"></path></svg>
+                            <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
                         </div>
                         <div class="why-feature-text">
-                            <h4>Reliable & Scalable</h4>
-                            <p>Brand development is the strategic process of creating, defining</p>
+                            <h4>Boutique Accountability</h4>
+                            <p>Senior consultants on every engagement, not a rotating account team.</p>
                         </div>
                     </div>
                 </div>
@@ -956,9 +914,9 @@
                 <div class="industries-text-col">
                     <span class="industries-eyebrow">INDUSTRIES WE SERVE</span>
                     <h2 class="industries-title">Industries Shaped by Our Work</h2>
-                    <p class="industries-desc">Find answers to our question about our consulting coverage neque sodales best options.</p>
+                    <p class="industries-desc">Tailored technology and advisory expertise across the sectors where downtime, security, and precision matter most.</p>
                     <div class="industries-btn-row">
-                        <a href="#" class="industries-cta-btn">Contact Us Now ↗</a>
+                        <a href="contact.html" class="industries-cta-btn">Speak to an Industry Specialist →</a>
                         <div class="industries-circle-ornament">
                             <span class="ornament-dot"></span>
                         </div>
@@ -967,51 +925,81 @@
 
                 <!-- Right grid column (industries links) -->
                 <div class="industries-links-col">
-                    <div class="industry-item-link">
-                        <div class="industry-img-mask">
-                            <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=150&q=80" alt="Healthcare">
+                    <div class="industry-item-link" onclick="location.href='contact.html'" style="cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 1rem;">
+                        <div style="display: flex; align-items: center; gap: 1rem;">
+                            <div class="industry-img-mask">
+                                <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=150&q=80" alt="Healthcare">
+                            </div>
+                            <div>
+                                <span class="industry-name" style="display: block; font-weight: 700; color: var(--text-dark);">Healthcare</span>
+                                <span class="industry-desc-small" style="display: block; font-size: 0.8rem; color: var(--text-muted); margin-top: 0.15rem; line-height: 1.3;">Secure, compliant systems that protect patient data and outcomes.</span>
+                            </div>
                         </div>
-                        <span class="industry-name">Healthcare</span>
                         <span class="industry-arrow">↗</span>
                     </div>
 
-                    <div class="industry-item-link">
-                        <div class="industry-img-mask">
-                            <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=150&q=80" alt="Education">
+                    <div class="industry-item-link" onclick="location.href='contact.html'" style="cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 1rem;">
+                        <div style="display: flex; align-items: center; gap: 1rem;">
+                            <div class="industry-img-mask">
+                                <img src="https://images.unsplash.com/photo-1559526324-4b87b5e36e44?auto=format&fit=crop&w=150&q=80" alt="Finance">
+                            </div>
+                            <div>
+                                <span class="industry-name" style="display: block; font-weight: 700; color: var(--text-dark);">Finance</span>
+                                <span class="industry-desc-small" style="display: block; font-size: 0.8rem; color: var(--text-muted); margin-top: 0.15rem; line-height: 1.3;">Infrastructure and security built for regulatory scrutiny and speed.</span>
+                            </div>
                         </div>
-                        <span class="industry-name">Education</span>
                         <span class="industry-arrow">↗</span>
                     </div>
 
-                    <div class="industry-item-link">
-                        <div class="industry-img-mask">
-                            <img src="https://images.unsplash.com/photo-1559526324-4b87b5e36e44?auto=format&fit=crop&w=150&q=80" alt="Finance">
+                    <div class="industry-item-link" onclick="location.href='contact.html'" style="cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 1rem;">
+                        <div style="display: flex; align-items: center; gap: 1rem;">
+                            <div class="industry-img-mask">
+                                <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=150&q=80" alt="Retail & E-Commerce">
+                            </div>
+                            <div>
+                                <span class="industry-name" style="display: block; font-weight: 700; color: var(--text-dark);">Retail & E-Commerce</span>
+                                <span class="industry-desc-small" style="display: block; font-size: 0.8rem; color: var(--text-muted); margin-top: 0.15rem; line-height: 1.3;">Resilient systems behind seamless customer experience.</span>
+                            </div>
                         </div>
-                        <span class="industry-name">Finance</span>
                         <span class="industry-arrow">↗</span>
                     </div>
 
-                    <div class="industry-item-link">
-                        <div class="industry-img-mask">
-                            <img src="https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=150&q=80" alt="AI Technology">
+                    <div class="industry-item-link" onclick="location.href='contact.html'" style="cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 1rem;">
+                        <div style="display: flex; align-items: center; gap: 1rem;">
+                            <div class="industry-img-mask">
+                                <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=150&q=80" alt="Logistics">
+                            </div>
+                            <div>
+                                <span class="industry-name" style="display: block; font-weight: 700; color: var(--text-dark);">Logistics</span>
+                                <span class="industry-desc-small" style="display: block; font-size: 0.8rem; color: var(--text-muted); margin-top: 0.15rem; line-height: 1.3;">Real-time visibility and infrastructure across the supply chain.</span>
+                            </div>
                         </div>
-                        <span class="industry-name">AI Technology</span>
                         <span class="industry-arrow">↗</span>
                     </div>
 
-                    <div class="industry-item-link">
-                        <div class="industry-img-mask">
-                            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=150&q=80" alt="E-Commerce">
+                    <div class="industry-item-link" onclick="location.href='contact.html'" style="cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 1rem;">
+                        <div style="display: flex; align-items: center; gap: 1rem;">
+                            <div class="industry-img-mask">
+                                <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=150&q=80" alt="Education">
+                            </div>
+                            <div>
+                                <span class="industry-name" style="display: block; font-weight: 700; color: var(--text-dark);">Education</span>
+                                <span class="industry-desc-small" style="display: block; font-size: 0.8rem; color: var(--text-muted); margin-top: 0.15rem; line-height: 1.3;">Technology platforms that scale with institutions and learners.</span>
+                            </div>
                         </div>
-                        <span class="industry-name">E-Commerce</span>
                         <span class="industry-arrow">↗</span>
                     </div>
 
-                    <div class="industry-item-link">
-                        <div class="industry-img-mask">
-                            <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=150&q=80" alt="Logistics">
+                    <div class="industry-item-link" onclick="location.href='contact.html'" style="cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 1rem;">
+                        <div style="display: flex; align-items: center; gap: 1rem;">
+                            <div class="industry-img-mask">
+                                <img src="https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=150&q=80" alt="Government & Public Sector">
+                            </div>
+                            <div>
+                                <span class="industry-name" style="display: block; font-weight: 700; color: var(--text-dark);">Government & Public Sector</span>
+                                <span class="industry-desc-small" style="display: block; font-size: 0.8rem; color: var(--text-muted); margin-top: 0.15rem; line-height: 1.3;">Enterprise-grade security and compliance at scale.</span>
+                            </div>
                         </div>
-                        <span class="industry-name">Logistics</span>
                         <span class="industry-arrow">↗</span>
                     </div>
                 </div>
@@ -1055,12 +1043,8 @@
         <div class="projects-container">
             <div class="projects-header">
                 <span class="projects-eyebrow">OUR FEATURED PROJECTS</span>
-                <h2 class="projects-title">Our Project Excellence</h2>
-                <p class="projects-subtitle">Read and update the latest news from us. donec eu magna quis felis.</p>
-                <!-- Decorative top ornament arrow -->
-                <div class="projects-top-ornament">
-                    <span class="ornament-arrow">→</span>
-                </div>
+                <h2 class="projects-title">Delivery You Can Verify, Not Just Promises You're Asked to Trust</h2>
+                <p class="projects-subtitle">A selection of the infrastructure, security, and digital work our clients rely on daily.</p>
             </div>
 
             <!-- Projects Cards Grid -->
@@ -1068,43 +1052,43 @@
                 <!-- Card 1 -->
                 <div class="project-grid-card">
                     <div class="project-img-wrapper">
-                        <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=600&q=80" alt="Web Development">
+                        <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=600&q=80" alt="Cloud & Infrastructure Migration">
                     </div>
-                    <div class="project-card-footer">
-                        <h3>Web Development</h3>
-                        <span class="project-arrow-link">↗</span>
+                    <div class="project-card-footer" style="display: flex; flex-direction: column; align-items: flex-start; gap: 0.25rem; padding: 1.5rem; position: relative;">
+                        <h3 style="font-size: 1.15rem; font-weight: 800; color: var(--text-dark); margin: 0;">Cloud & Infrastructure Migration</h3>
+                        <p style="font-size: 0.8rem; color: var(--text-muted); line-height: 1.4; margin: 0.25rem 0 0;">Hybrid and multi-cloud deployments engineered for uptime.</p>
+                        <span class="project-arrow-link" style="position: absolute; right: 1.5rem; top: 1.5rem;">↗</span>
                     </div>
                 </div>
 
                 <!-- Card 2 -->
                 <div class="project-grid-card">
                     <div class="project-img-wrapper">
-                        <img src="https://images.unsplash.com/photo-1531747118685-ca8fa6e08806?auto=format&fit=crop&w=600&q=80" alt="IT Support Managed">
+                        <img src="https://images.unsplash.com/photo-1531747118685-ca8fa6e08806?auto=format&fit=crop&w=600&q=80" alt="Managed IT & Cybersecurity">
                     </div>
-                    <div class="project-card-footer">
-                        <h3>IT Support Managed</h3>
-                        <span class="project-arrow-link">↗</span>
+                    <div class="project-card-footer" style="display: flex; flex-direction: column; align-items: flex-start; gap: 0.25rem; padding: 1.5rem; position: relative;">
+                        <h3 style="font-size: 1.15rem; font-weight: 800; color: var(--text-dark); margin: 0;">Managed IT & Cybersecurity</h3>
+                        <p style="font-size: 0.8rem; color: var(--text-muted); line-height: 1.4; margin: 0.25rem 0 0;">24/7 monitored support and threat protection at enterprise scale.</p>
+                        <span class="project-arrow-link" style="position: absolute; right: 1.5rem; top: 1.5rem;">↗</span>
                     </div>
                 </div>
 
                 <!-- Card 3 -->
                 <div class="project-grid-card">
                     <div class="project-img-wrapper">
-                        <img src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=600&q=80" alt="Product Engineering">
+                        <img src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=600&q=80" alt="AI & Digital Product Engineering">
                     </div>
-                    <div class="project-card-footer">
-                        <h3>Product Engineering</h3>
-                        <span class="project-arrow-link">↗</span>
+                    <div class="project-card-footer" style="display: flex; flex-direction: column; align-items: flex-start; gap: 0.25rem; padding: 1.5rem; position: relative;">
+                        <h3 style="font-size: 1.15rem; font-weight: 800; color: var(--text-dark); margin: 0;">AI & Digital Product Engineering</h3>
+                        <p style="font-size: 0.8rem; color: var(--text-muted); line-height: 1.4; margin: 0.25rem 0 0;">Custom AI systems and platforms, built from concept to production.</p>
+                        <span class="project-arrow-link" style="position: absolute; right: 1.5rem; top: 1.5rem;">↗</span>
                     </div>
                 </div>
             </div>
 
             <!-- Under project callout panel -->
-            <div class="project-callout-panel">
-                <div class="blue-arrow-box">
-                    <span class="chevron-right">&gt;</span>
-                </div>
-                <p class="callout-panel-text">Facing Obstacles in Construction Project? <a href="#" class="callout-link-underline">View All Projects</a></p>
+            <div class="project-callout-panel" style="justify-content: center;">
+                <p class="callout-panel-text">Facing a Technology Challenge? <a href="contact.html" class="callout-link-underline">View All Projects →</a></p>
             </div>
         </div>
     </section>
@@ -1114,13 +1098,12 @@
         <div class="testimonials-container">
             <div class="testimonials-header-row">
                 <div class="testimonials-header-left">
-                    <span class="testimonials-eyebrow">OUR CLIENTS TESTIMONIALS</span>
-                    <h2 class="testimonials-title">What Our Customers Say?</h2>
-                    <p class="testimonials-desc">Find answers to our question about our consulting coverage options.</p>
+                    <span class="testimonials-eyebrow">OUR CLIENTS' TESTIMONIALS</span>
+                    <h2 class="testimonials-title">What Our Clients Say</h2>
                 </div>
                 <div class="testimonials-header-right">
                     <div class="satisfaction-number">98<span class="percent-blue">%</span></div>
-                    <div class="satisfaction-label">Customers Satisfaction</div>
+                    <div class="satisfaction-label">Client Satisfaction</div>
                 </div>
             </div>
 
@@ -1134,11 +1117,11 @@
                         <span class="testimonial-category" id="testimonial-category">Business Strategy</span>
                         <span class="testimonial-stars">★★★★★</span>
                     </div>
-                    <p class="testimonial-quote" id="testimonial-quote">"The standard chunk of Lorem Ipsum used since the 1500s is reproduced below for those interested, Bonorum Malorum Cicero are also their exact original form, accompanied by English versions."</p>
+                    <p class="testimonial-quote" id="testimonial-quote">"Guardian One manages our infrastructure, security, and strategy as one connected effort — not three separate vendors we have to coordinate ourselves. That alone has saved us months of internal overhead."</p>
                     <div class="testimonial-author-row">
                         <div class="author-details">
-                            <h4 id="testimonial-author">Leslie Alexander</h4>
-                            <p id="testimonial-position">President of Sales</p>
+                            <h4 id="testimonial-author">Leila Al Mansoori</h4>
+                            <p id="testimonial-position">Director of Operations</p>
                         </div>
                         <div class="slider-controls">
                             <button class="slider-btn btn-prev" aria-label="Previous Testimonial">←</button>
@@ -1150,91 +1133,44 @@
         </div>
 
         <!-- Trusted Brands banner container (Dark blue #061153) -->
-        <div class="trusted-brands-container">
-            <div class="trusted-brands-content">
-                <h3 class="brands-title">Trusted By 5000+ Worldwide Brand & Customers</h3>
-                <div class="brands-logos-row">
-                    <div class="brand-logo-item"><span class="logo-icon">■</span> Puzzle</div>
-                    <div class="brand-logo-item"><span class="logo-icon">◎</span> cowrywise</div>
-                    <div class="brand-logo-item"><span class="logo-icon">◇</span> access</div>
-                    <div class="brand-logo-item"><span class="logo-icon">✙</span> Fast Aid</div>
-                    <div class="brand-logo-item"><span class="logo-icon">✱</span> Asterisk</div>
+        <div class="trusted-brands-container" style="padding: 12.5rem 2rem 4rem;">
+            <div class="trusted-brands-content" style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; gap: 2rem;">
+                <h3 class="brands-title" style="font-size: 0.95rem; font-weight: 800; color: #ffffff; letter-spacing: 2px; text-transform: uppercase; text-align: center; margin: 0;">OUR TECHNOLOGY PARTNERS</h3>
+                <div class="brands-logos-row" style="display: flex; gap: 3.5rem; justify-content: center; flex-wrap: wrap; font-size: 1.15rem; font-weight: 800; color: #ffffff; opacity: 0.9;">
+                    <div class="brand-logo-item" style="display: flex; align-items: center; gap: 0.5rem;"><span style="color: #0055ff;">☁</span> AWS</div>
+                    <div class="brand-logo-item" style="display: flex; align-items: center; gap: 0.5rem;"><span style="color: #0055ff;">⧉</span> Microsoft Azure</div>
+                    <div class="brand-logo-item" style="display: flex; align-items: center; gap: 0.5rem;"><span style="color: #0055ff;">⚙</span> HPE</div>
+                    <div class="brand-logo-item" style="display: flex; align-items: center; gap: 0.5rem;"><span style="color: #0055ff;">🛡</span> Fortinet</div>
+                    <div class="brand-logo-item" style="display: flex; align-items: center; gap: 0.5rem;"><span style="color: #0055ff;">⚔</span> SonicWall</div>
+                    <div class="brand-logo-item" style="display: flex; align-items: center; gap: 0.5rem;"><span style="color: #0055ff;">⚡</span> Aruba</div>
                 </div>
             </div>
+        </div>
     </section>
 
-    <!-- Value Driven Pricing Section -->
-    <section class="section-pricing" id="pricing-section">
-        <div class="pricing-container">
-            <div class="pricing-grid">
-                <!-- Left Content: Title and Plan Cards -->
-                <div class="pricing-left-col">
-                    <span class="pricing-eyebrow">PRICING PLAN</span>
-                    <h2 class="pricing-title">Value Driven Pricing</h2>
-                    <p class="pricing-desc">Find answers to our question about our consulting coverage options.</p>
+    <!-- Trusted Clients Moving Marquee Section -->
+    <section class="section-trusted-clients" style="padding: 5rem 0 4rem; background: #ffffff; text-align: center; overflow: hidden;">
+        <div class="trusted-clients-container" style="max-width: 1200px; margin: 0 auto; padding: 0 1.5rem;">
+            <span class="clients-eyebrow" style="font-size: 0.9rem; font-weight: 800; color: #0055ff; letter-spacing: 2px; text-transform: uppercase; display: block; margin-bottom: 2.5rem;">TRUSTED BY 300+ CLIENTS ACROSS 15+ COUNTRIES</span>
+            
+            <div class="scrolling-ticker-wrapper" style="background: transparent; padding: 1rem 0; border: none; box-shadow: none;">
+                <div class="ticker-track" style="animation-duration: 30s;">
+                    <div class="brand-logo-item" style="display: inline-flex; align-items: center; gap: 0.75rem; margin: 0 2.5rem; font-size: 1.25rem; font-weight: 800; color: var(--text-dark); opacity: 0.85;"><span style="color: #0055ff; font-size: 1.5rem;">■</span> Puzzle</div>
+                    <div class="brand-logo-item" style="display: inline-flex; align-items: center; gap: 0.75rem; margin: 0 2.5rem; font-size: 1.25rem; font-weight: 800; color: var(--text-dark); opacity: 0.85;"><span style="color: #0055ff; font-size: 1.5rem;">◎</span> Cowrywise</div>
+                    <div class="brand-logo-item" style="display: inline-flex; align-items: center; gap: 0.75rem; margin: 0 2.5rem; font-size: 1.25rem; font-weight: 800; color: var(--text-dark); opacity: 0.85;"><span style="color: #0055ff; font-size: 1.5rem;">◇</span> Access Bank</div>
+                    <div class="brand-logo-item" style="display: inline-flex; align-items: center; gap: 0.75rem; margin: 0 2.5rem; font-size: 1.25rem; font-weight: 800; color: var(--text-dark); opacity: 0.85;"><span style="color: #0055ff; font-size: 1.5rem;">✙</span> Fast Aid</div>
+                    <div class="brand-logo-item" style="display: inline-flex; align-items: center; gap: 0.75rem; margin: 0 2.5rem; font-size: 1.25rem; font-weight: 800; color: var(--text-dark); opacity: 0.85;"><span style="color: #0055ff; font-size: 1.5rem;">✱</span> Asterisk</div>
+                    <div class="brand-logo-item" style="display: inline-flex; align-items: center; gap: 0.75rem; margin: 0 2.5rem; font-size: 1.25rem; font-weight: 800; color: var(--text-dark); opacity: 0.85;"><span style="color: #0055ff; font-size: 1.5rem;">⚡</span> TechCorp</div>
+                    <div class="brand-logo-item" style="display: inline-flex; align-items: center; gap: 0.75rem; margin: 0 2.5rem; font-size: 1.25rem; font-weight: 800; color: var(--text-dark); opacity: 0.85;"><span style="color: #0055ff; font-size: 1.5rem;">◈</span> GlobalLogic</div>
 
-                    <!-- Plan Cards Row -->
-                    <div class="pricing-cards-row">
-                        <!-- Lite Plan -->
-                        <div class="pricing-card">
-                            <div class="pricing-card-header">
-                                <div class="pricing-price-box">
-                                    <span class="price-currency">$</span>
-                                    <span class="price-val">29</span>
-                                    <span class="price-period">/ Per Monthly</span>
-                                </div>
-                                <h3 class="plan-name">Lite Plan</h3>
-                            </div>
-                            <div class="pricing-card-features">
-                                <h4>Lite Plan includes:</h4>
-                                <ul>
-                                    <li class="feature-included"><span class="feature-icon">✓</span> Powerful admin panel</li>
-                                    <li class="feature-included"><span class="feature-icon">✓</span> 1 Native android app</li>
-                                    <li class="feature-excluded"><span class="feature-icon">×</span> Multi-language support</li>
-                                </ul>
-                            </div>
-                            <div class="pricing-card-btn-wrap">
-                                <a href="#" class="pricing-btn solid">Get Started Now</a>
-                            </div>
-                        </div>
-
-                        <!-- Star Plan -->
-                        <div class="pricing-card">
-                            <div class="pricing-card-header">
-                                <div class="pricing-price-box">
-                                    <span class="price-currency">$</span>
-                                    <span class="price-val">49</span>
-                                    <span class="price-period">/ Per Monthly</span>
-                                </div>
-                                <h3 class="plan-name">Star Plan</h3>
-                            </div>
-                            <div class="pricing-card-features">
-                                <h4>Lite Plan includes:</h4>
-                                <ul>
-                                    <li class="feature-included"><span class="feature-icon">✓</span> Powerful admin panel</li>
-                                    <li class="feature-included"><span class="feature-icon">✓</span> 1 Native android app</li>
-                                    <li class="feature-excluded"><span class="feature-icon">×</span> Multi-language support</li>
-                                </ul>
-                            </div>
-                            <div class="pricing-card-btn-wrap">
-                                <a href="#" class="pricing-btn outline">Get Started Now</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Right Content: Premium Robot Visual with bottom overlay -->
-                <div class="pricing-right-col">
-                    <div class="pricing-visual-card">
-                        <img src="https://images.unsplash.com/photo-1531747118685-ca8fa6e08806?auto=format&fit=crop&w=700&q=80" alt="Value Driven Pricing Robot Support">
-                        <div class="pricing-visual-overlay">
-                            <div class="overlay-phone-row">
-                                <span class="phone-icon">📞</span>
-                                <span class="phone-num">888 999 0000</span>
-                            </div>
-                            <a href="#" class="overlay-talk-btn">Let's Talk ↗</a>
-                        </div>
-                    </div>
+                    <!-- Duplicate set for continuous infinite scroll -->
+                    <div class="brand-logo-item" style="display: inline-flex; align-items: center; gap: 0.75rem; margin: 0 2.5rem; font-size: 1.25rem; font-weight: 800; color: var(--text-dark); opacity: 0.85;"><span style="color: #0055ff; font-size: 1.5rem;">■</span> Puzzle</div>
+                    <div class="brand-logo-item" style="display: inline-flex; align-items: center; gap: 0.75rem; margin: 0 2.5rem; font-size: 1.25rem; font-weight: 800; color: var(--text-dark); opacity: 0.85;"><span style="color: #0055ff; font-size: 1.5rem;">◎</span> Cowrywise</div>
+                    <div class="brand-logo-item" style="display: inline-flex; align-items: center; gap: 0.75rem; margin: 0 2.5rem; font-size: 1.25rem; font-weight: 800; color: var(--text-dark); opacity: 0.85;"><span style="color: #0055ff; font-size: 1.5rem;">◇</span> Access Bank</div>
+                    <div class="brand-logo-item" style="display: inline-flex; align-items: center; gap: 0.75rem; margin: 0 2.5rem; font-size: 1.25rem; font-weight: 800; color: var(--text-dark); opacity: 0.85;"><span style="color: #0055ff; font-size: 1.5rem;">✙</span> Fast Aid</div>
+                    <div class="brand-logo-item" style="display: inline-flex; align-items: center; gap: 0.75rem; margin: 0 2.5rem; font-size: 1.25rem; font-weight: 800; color: var(--text-dark); opacity: 0.85;"><span style="color: #0055ff; font-size: 1.5rem;">✱</span> Asterisk</div>
+                    <div class="brand-logo-item" style="display: inline-flex; align-items: center; gap: 0.75rem; margin: 0 2.5rem; font-size: 1.25rem; font-weight: 800; color: var(--text-dark); opacity: 0.85;"><span style="color: #0055ff; font-size: 1.5rem;">⚡</span> TechCorp</div>
+                    <div class="brand-logo-item" style="display: inline-flex; align-items: center; gap: 0.75rem; margin: 0 2.5rem; font-size: 1.25rem; font-weight: 800; color: var(--text-dark); opacity: 0.85;"><span style="color: #0055ff; font-size: 1.5rem;">◈</span> GlobalLogic</div>
                 </div>
             </div>
         </div>
@@ -1315,65 +1251,70 @@
     <section class="section-blog" id="blog-section">
         <div class="blog-container">
             <div class="blog-header">
-                <span class="blog-eyebrow">READ OUR BLOG & NEWS</span>
+                <span class="blog-eyebrow">From OUR BLOG & NEWS</span>
                 <h2 class="blog-title">Featured News & Insights</h2>
-                <p class="blog-subtitle">This retains a dynamic action oriented feel and aligns with consulting core theme dynamic.</p>
+                <p class="blog-subtitle">Perspective on where IT, cybersecurity, AI, and business strategy are heading next.</p>
             </div>
 
             <div class="blog-grid">
                 <!-- Card 1 -->
                 <article class="blog-card">
                     <div class="blog-img-wrapper">
-                        <img src="https://images.unsplash.com/photo-1593508512255-86ab42a8e620?auto=format&fit=crop&w=600&q=80" alt="Top Tech Trends">
+                        <img src="https://images.unsplash.com/photo-1593508512255-86ab42a8e620?auto=format&fit=crop&w=600&q=80" alt="Cyber Risk in the UAE">
                         <div class="blog-meta-bar">
-                            <span class="meta-item"><span class="meta-icon">👤</span> techzenwp</span>
-                            <span class="meta-item"><span class="meta-icon">🏷️</span> AI Agency</span>
+                            <span class="meta-item"><span class="meta-icon">👤</span> Guardian One</span>
+                            <span class="meta-item"><span class="meta-icon">🏷️</span> Nexus</span>
                             <span class="meta-item"><span class="meta-icon">📅</span> April 19, 2026</span>
                         </div>
                     </div>
                     <div class="blog-body">
-                        <h3>Top Tech Trends You Need to Watch in 2026</h3>
+                        <h3>Cyber Risk in the UAE: What Enterprises Need to Know in 2026</h3>
                         <div class="title-divider-line"></div>
-                        <p>Insights That Drive Business Smarter Forward Consectetur adipisicing elit,...</p>
-                        <a href="#" class="blog-readmore">Read More</a>
+                        <p>Key regulatory updates, threat intelligence, and governance frameworks for executive teams.</p>
+                        <a href="contact.html" class="blog-readmore">Read More →</a>
                     </div>
                 </article>
 
                 <!-- Card 2 -->
                 <article class="blog-card">
                     <div class="blog-img-wrapper">
-                        <img src="https://images.unsplash.com/photo-1504639725590-34d0984388bd?auto=format&fit=crop&w=600&q=80" alt="Why Tech Skills Are Essential">
+                        <img src="https://images.unsplash.com/photo-1504639725590-34d0984388bd?auto=format&fit=crop&w=600&q=80" alt="Cloud & AI Strategy">
                         <div class="blog-meta-bar">
-                            <span class="meta-item"><span class="meta-icon">👤</span> techzenwp</span>
-                            <span class="meta-item"><span class="meta-icon">🏷️</span> AI Agency</span>
+                            <span class="meta-item"><span class="meta-icon">👤</span> Guardian One</span>
+                            <span class="meta-item"><span class="meta-icon">🏷️</span> Nexus</span>
                             <span class="meta-item"><span class="meta-icon">📅</span> April 19, 2026</span>
                         </div>
                     </div>
                     <div class="blog-body">
-                        <h3>Why Tech Skills Are Essential in Today's World</h3>
+                        <h3>Why Cloud & AI Strategy Can No Longer Be Separate Conversations</h3>
                         <div class="title-divider-line"></div>
-                        <p>Insights That Drive Business Smarter Forward Consectetur adipisicing elit,...</p>
-                        <a href="#" class="blog-readmore">Read More</a>
+                        <p>Unifying your infrastructure and intelligence roadmap to eliminate operational friction.</p>
+                        <a href="contact.html" class="blog-readmore">Read More →</a>
                     </div>
                 </article>
 
                 <!-- Card 3 -->
                 <article class="blog-card">
                     <div class="blog-img-wrapper">
-                        <img src="https://images.unsplash.com/photo-1531747118685-ca8fa6e08806?auto=format&fit=crop&w=600&q=80" alt="How Technology is Changing the Future of Work">
+                        <img src="https://images.unsplash.com/photo-1531747118685-ca8fa6e08806?auto=format&fit=crop&w=600&q=80" alt="Resilient IT Backbone">
                         <div class="blog-meta-bar">
-                            <span class="meta-item"><span class="meta-icon">👤</span> techzenwp</span>
-                            <span class="meta-item"><span class="meta-icon">🏷️</span> AI Agency</span>
+                            <span class="meta-item"><span class="meta-icon">👤</span> Guardian One</span>
+                            <span class="meta-item"><span class="meta-icon">🏷️</span> Nexus</span>
                             <span class="meta-item"><span class="meta-icon">📅</span> April 19, 2026</span>
                         </div>
                     </div>
                     <div class="blog-body">
-                        <h3>How Technology is Changing the Future of Work</h3>
+                        <h3>Building a Resilient IT Backbone for Regional Growth</h3>
                         <div class="title-divider-line"></div>
-                        <p>Insights That Drive Business Smarter Forward Consectetur adipisicing elit,...</p>
-                        <a href="#" class="blog-readmore">Read More</a>
+                        <p>How enterprise leaders scale IT operations across multi-market operational footprints.</p>
+                        <a href="contact.html" class="blog-readmore">Read More →</a>
                     </div>
                 </article>
+            </div>
+
+            <!-- Read More Articles Button -->
+            <div style="text-align: center; margin-top: 3.5rem;">
+                <a href="contact.html" class="innovation-cta-btn" style="display: inline-block;">Read More Articles →</a>
             </div>
         </div>
     </section>
